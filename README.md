@@ -9,7 +9,6 @@ Nebenbei entwickle ich Websites und Web-Apps, meistens mit Next.js und TypeScrip
 - **[busch-hq.com](https://busch-hq.com)** – mein Portfolio mit interaktivem Lebenslauf
 - **anblix** – Websites für kleine Unternehmen, Design und Umsetzung aus einer Hand
 - **Fitness-Coach-App** – eine Web-App für Trainingspläne und Fortschritts-Tracking
-- **Area 710** – die neue Website für einen Verein
 
 Die Repos dazu sind privat. Wenn dich eins der Projekte interessiert, schreib mir gern, dann zeige ich es dir.
 
