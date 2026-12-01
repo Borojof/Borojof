@@ -1,8 +1,8 @@
 # Robin Busch
 
-Ich mache meine Ausbildung zum Fachinformatiker für Daten- und Prozessanalyse bei der Mercedes-Benz AG. Dort arbeite ich mit Daten und Prozessen und suche nach Stellen, an denen sich etwas vereinfachen oder automatisieren lässt.
+Ich mache meine Ausbildung zum Fachinformatiker für Daten- und Prozessanalyse bei der Mercedes-Benz AG. Dort arbeite ich mit Daten, AI und suche nach Stellen, an denen sich etwas vereinfachen oder automatisieren lässt.
 
-Nebenbei entwickle ich Websites und Web-Apps, meistens mit Next.js und TypeScript. Ein Teil davon läuft über anblix, meine kleine Webdesign-Agentur.
+Nebenbei entwickle ich Websites und Web-Apps, meistens mit Next.js und TypeScript.
 
 ## Woran ich arbeite
 
