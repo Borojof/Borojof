@@ -1,16 +1,23 @@
-## Hi there 👋
+# Robin Busch
 
-<!--
-**Borojof/Borojof** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich mache meine Ausbildung zum Fachinformatiker für Daten- und Prozessanalyse bei der Mercedes-Benz AG. Dort arbeite ich mit Daten und Prozessen und suche nach Stellen, an denen sich etwas vereinfachen oder automatisieren lässt.
 
-Here are some ideas to get you started:
+Nebenbei entwickle ich Websites und Web-Apps, meistens mit Next.js und TypeScript. Ein Teil davon läuft über anblix, meine kleine Webdesign-Agentur.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Woran ich arbeite
+
+- **[busch-hq.com](https://busch-hq.com)** – mein Portfolio mit interaktivem Lebenslauf
+- **anblix** – Websites für kleine Unternehmen, Design und Umsetzung aus einer Hand
+- **Fitness-Coach-App** – eine Web-App für Trainingspläne und Fortschritts-Tracking
+
+Die Repos dazu sind privat. Wenn dich eins der Projekte interessiert, schreib mir gern, dann zeige ich es dir.
+
+## Womit ich arbeite
+
+**Web:** TypeScript, JavaScript, React, Next.js, HTML/CSS, Prisma, Supabase<br>
+**Daten:** Python, SQL, PostgreSQL, Power BI, KNIME<br>
+**Infrastruktur:** Docker, Linux, Git, Vercel, Cloudflare
+
+## Kontakt
+
+Am einfachsten erreichst du mich über [LinkedIn](https://www.linkedin.com/in/robin-busch-b80310371) oder über meine Website [busch-hq.com](https://busch-hq.com).
